@@ -1,3 +1,4 @@
+<img width="585" height="445" alt="image (10)" src="https://github.com/user-attachments/assets/ba421e2a-a585-400a-934c-c69fce222b58" />
 # 모듈 구조를 적용한 달기지 제작
 **Making a Moon Base Using a Modular Structure**
 
